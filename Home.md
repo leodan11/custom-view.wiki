@@ -1,1 +1,1 @@
-Welcome to the CustomView wiki!
+Welcome to the Documentation of the CustomView library.
