@@ -1,10 +1,10 @@
-Don't forget to add the dependency `com.github.leodan11.custom-view:drawable` to your build file
+Don't forget to add `implementation "com.github.leodan11.custom-view:drawable:$custom_version"` to your build file
 
-## MaterialBadgeDrawable
+# MaterialBadgeDrawable
 
-TextView to display a badge with text or numerical content.
+Drawable to display a `TextView` with text or numerical content.
 
-### Credits
+## Credits
 The badge module is taken from [Badge](https://github.com/nekocode/Badge). Credits go completely to its creator and the people who has contributed with those pull requests.
 
 ### Types
