@@ -32,3 +32,32 @@ val drawable = MaterialBadgeDrawable.Builder()
 findViewById<TextView>(R.id.text).text = drawable.toSpannable()
 
 ```
+
+# TextDrawable
+
+This light-weight library provides images with letter/text. It extends the Drawable class thus can be used with existing/custom/network ImageView classes.
+
+## Credits
+The module is taken from [
+TextDrawable](https://github.com/amulyakhare/TextDrawable). Credits go completely to its creator and the people who has contributed with those pull requests.
+
+### Creating the View
+
+``` xml
+<ImageView 
+      android:layout_width="60dp"
+      android:layout_height="60dp"
+      android:id="@+id/image_view" />
+```
+
+Then
+
+```java
+
+TextDrawable drawable = TextDrawable.builder().buildRect("A", Color.RED);
+ImageView image = (ImageView) findViewById(R.id.image_view);
+image.setImageDrawable(drawable);
+
+```
+
+
