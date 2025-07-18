@@ -67,7 +67,7 @@ The module is taken from [FloatingActionButtonSpeedDial](https://github.com/lein
 ### Creating the View
 
 ``` xml
-<com.github.leodan11.customview.widget.speeddial.SpeedDialView
+<com.github.leodan11.customview.widget.SpeedDialView
             android:id="@+id/speedDial"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
