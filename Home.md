@@ -28,4 +28,4 @@ dependencies {
 
 ## Use
 
-Once you've completed the setup, you're ready to use the components. [Let's get started!](https://github.com/leodan11/custom-view/wiki/Getting-Started)
+Once you've completed the setup, you're ready to use the components. [Let's get started!](https://github.com/leodan11/custom-view/wiki/Core-overview)
