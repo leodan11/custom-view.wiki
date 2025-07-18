@@ -4,7 +4,25 @@ This chapter covers the basic setup for using this library.
 
 As a first step, add a dependency to this library to your project. How to do that is described in the [usage](https://github.com/leodan11/CustomView#gradle) section of this repository. Gradle is the recommended way of using this library as a dependency.
 
+- Step 1. Add the JitPack repository to your build file.
 
-# ReadMoreOptions
+Add it in your root build.gradle at the end of repositories:
 
-Convert your TextView in ExpandableTextView with added options ReadMore/ReadLess. [Documentation](https://github.com/leodan11/ReadMoreOptions?tab=readme-ov-file#usage).
+ ```kotlin
+repositories {
+  maven(url = "https://jitpack.io")
+}
+```
+
+- Step 2. Add the dependency
+
+```kotlin
+dependencies {
+  val custom_version = "x.x.x"
+
+  implementation("com.github.leodan11.custom-view:core:$custom_version")  // Mandatory
+  // Optional
+  implementation("com.github.leodan11.custom-view:module:$custom_version")
+}
+```
+
