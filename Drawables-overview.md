@@ -1,13 +1,29 @@
 Don't forget to add `implementation "com.github.leodan11.custom-view:drawable:$custom_version"` to your build file
 
-# MaterialBadgeDrawable
+### DrawableBadge
+
+Drawable to display a `ImageView` with numerical content.
+```kotlin
+
+val bitmap = Bitmap()
+
+val badge = DrawableBadge.Builder(context)
+                .textColor(R.color.white)
+                .badgeColor(R.color.purple_500)
+                .bitmap(bitmap)
+                .build()
+
+binding.imageView.setImageDrawable(badge.get(3))
+```
+
+
+### MaterialBadgeDrawable
 
 Drawable to display a `TextView` with text or numerical content.
 
-## Credits
-The badge module is taken from [Badge](https://github.com/nekocode/Badge). Credits go completely to its creator and the people who has contributed with those pull requests.
+> Credits: The badge module is taken from [Badge](https://github.com/nekocode/Badge). Credits go completely to its creator and the people who has contributed with those pull requests.
 
-### Types
+* Types
 
 There are different types you can use.
 
@@ -17,7 +33,7 @@ There are different types you can use.
 | `TYPE_WITH_TWO_TEXT`  | ![TYPE_WITH_TWO_TEXT](https://github.com/nekocode/Badge/blob/master/art/two_text.png) | `TYPE_WITH_TWO_TEXT_COMPLEMENTARY` | ![TYPE_WITH_TWO_TEXT_COMPLEMENTARY](https://github.com/nekocode/Badge/blob/master/art/two_text_complementary.png) |
 
 
-### Implementation
+* Implementation
 
 ```kotlin
 
@@ -33,15 +49,13 @@ findViewById<TextView>(R.id.text).text = drawable.toSpannable()
 
 ```
 
-# TextDrawable
+### TextDrawable
 
 This light-weight library provides images with letter/text. It extends the Drawable class thus can be used with existing/custom/network ImageView classes.
 
-## Credits
-The module is taken from [
-TextDrawable](https://github.com/amulyakhare/TextDrawable). Credits go completely to its creator and the people who has contributed with those pull requests.
+> Credits: The module is taken from [TextDrawable](https://github.com/amulyakhare/TextDrawable). Credits go completely to its creator and the people who has contributed with those pull requests.
 
-### Creating the View
+* Creating the View
 
 ``` xml
 <ImageView 
